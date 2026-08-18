@@ -1,0 +1,135 @@
+/* ==========================================================================
+   E-WASTE COLLECTION & RECYCLING SERVICE — RTL (RIGHT-TO-LEFT) STYLESHEET
+   ========================================================================== */
+
+[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+}
+
+[dir="rtl"] .text-left {
+  text-align: right;
+}
+
+[dir="rtl"] .text-right {
+  text-align: left;
+}
+
+/* Header RTL */
+[dir="rtl"] .header-actions {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .nav-desktop {
+  margin-right: 0;
+  margin-left: auto;
+}
+
+[dir="rtl"] .mobile-offcanvas {
+  right: auto;
+  left: -100%;
+  border-left: none;
+  border-right: 1px solid var(--border-subtle);
+  box-shadow: 10px 0 40px rgba(0, 0, 0, 0.5);
+  transition: left 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[dir="rtl"] .mobile-offcanvas.active {
+  left: 0;
+  right: auto;
+}
+
+/* Badges & Eyebrows */
+[dir="rtl"] .hero-badge-1 {
+  right: auto;
+  left: -10px;
+}
+
+[dir="rtl"] .hero-badge-2 {
+  left: auto;
+  right: -20px;
+}
+
+[dir="rtl"] .hero-visual-overlay-badge {
+  text-align: right;
+}
+
+/* Editorial Layout */
+[dir="rtl"] .editorial-quote-box {
+  border-left: none;
+  border-right: 3px solid var(--brand-lime);
+  border-radius: var(--radius-md) 0 0 var(--radius-md);
+}
+
+[dir="rtl"] .issue-item {
+  text-align: right;
+}
+
+/* Orbit Step Pills */
+[dir="rtl"] .orbit-step-1 {
+  left: auto;
+  right: 10%;
+}
+
+[dir="rtl"] .orbit-step-2 {
+  right: auto;
+  left: 10%;
+}
+
+[dir="rtl"] .orbit-step-3 {
+  right: auto;
+  left: 15%;
+}
+
+[dir="rtl"] .orbit-step-4 {
+  left: auto;
+  right: 15%;
+}
+
+[dir="rtl"] .orbit-step-5 {
+  right: auto;
+  left: 2%;
+}
+
+/* Footer RTL */
+[dir="rtl"] .footer-links {
+  text-align: right;
+}
+
+[dir="rtl"] .footer-link:hover {
+  padding-left: 0;
+  padding-right: 4px;
+}
+
+[dir="rtl"] .footer-newsletter-form {
+  flex-direction: row-reverse;
+}
+
+/* Buttons with arrows/icons */
+[dir="rtl"] .btn-link svg,
+[dir="rtl"] .btn svg {
+  transform: scaleX(-1);
+}
+
+[dir="rtl"] .journey-arrow {
+  transform: scaleX(-1);
+}
+
+/* FAQ Accordion */
+[dir="rtl"] .faq-question {
+  text-align: right;
+}
+
+/* Forms */
+[dir="rtl"] .form-label {
+  text-align: right;
+}
+
+[dir="rtl"] .coverage-input-row {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .back-to-top-btn {
+  right: auto;
+  left: 30px;
+}
