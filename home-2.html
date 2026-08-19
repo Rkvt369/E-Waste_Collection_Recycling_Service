@@ -57,12 +57,19 @@
 
       <!-- Desktop Nav -->
       <nav class="nav-desktop" aria-label="Primary Navigation">
+
         <a href="index.html" class="nav-link">Home</a>
+
         <a href="home-2.html" class="nav-link active">Home 2</a>
-        <a href="services.html" class="nav-link">Services</a>
-        <a href="impact.html" class="nav-link">Impact</a>
+
         <a href="about.html" class="nav-link">About</a>
+
+        <a href="services.html" class="nav-link">Services</a>
+
+        <a href="impact.html" class="nav-link">Impact</a>
+
         <a href="contact.html" class="nav-link">Contact</a>
+
       </nav>
 
       <!-- Header Actions -->
@@ -128,13 +135,19 @@
         </button>
       </div>
       <nav class="offcanvas-nav">
-        <a href="index.html" class="offcanvas-link">Home 1</a>
-        <a href="home-2.html" class="offcanvas-link active">Home 2 (Circular Orbit)</a>
+
+        <a href="index.html" class="offcanvas-link">Home</a>
+
+        <a href="home-2.html" class="offcanvas-link active">Home 2</a>
+
+        <a href="about.html" class="offcanvas-link">About</a>
+
         <a href="services.html" class="offcanvas-link">Services</a>
-        <a href="service-details.html" class="offcanvas-link">Service Details</a>
-        <a href="impact.html" class="offcanvas-link">Recycling Impact</a>
-        <a href="about.html" class="offcanvas-link">About Us</a>
-        <a href="contact.html" class="offcanvas-link">Contact & Depot</a>
+
+        <a href="impact.html" class="offcanvas-link">Impact</a>
+
+        <a href="contact.html" class="offcanvas-link">Contact</a>
+
       </nav>
     </div>
     <div>
@@ -291,44 +304,56 @@
 
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px;">
           <!-- Stage 1 -->
-          <div class="card-solid" data-reveal data-reveal-delay="100">
-            <div class="step-number-badge">01</div>
-            <h3>1. Doorstep Collection</h3>
+          <div class="card-solid text-center" data-reveal data-reveal-delay="100">
+            <div class="step-card-media">
+              <img src="assets/images/step_collection.jpg" alt="Doorstep Collection">
+            </div>
+            <h3>Doorstep Collection</h3>
             <p>GPS-monitored electric vehicles collect devices in tamper-evident containers with digitized receipt logging.</p>
           </div>
 
           <!-- Stage 2 -->
-          <div class="card-solid" data-reveal data-reveal-delay="150">
-            <div class="step-number-badge">02</div>
-            <h3>2. Visual & Hardware Inspection</h3>
+          <div class="card-solid text-center" data-reveal data-reveal-delay="150">
+            <div class="step-card-media">
+              <img src="assets/images/step_inspection.jpg" alt="Visual & Hardware Inspection">
+            </div>
+            <h3>Visual & Hardware Inspection</h3>
             <p>Technicians barcode each item, assessing health, battery status, and categorizing for reuse vs. refining.</p>
           </div>
 
           <!-- Stage 3 -->
-          <div class="card-solid" data-reveal data-reveal-delay="200">
-            <div class="step-number-badge">03</div>
-            <h3>3. Data-Safe Processing</h3>
+          <div class="card-solid text-center" data-reveal data-reveal-delay="200">
+            <div class="step-card-media">
+              <img src="assets/images/step_data_processing.jpg" alt="Data-Safe Processing">
+            </div>
+            <h3>Data-Safe Processing</h3>
             <p>Storage drives undergo certified NIST 800-88 cryptographic sanitization or physical hydraulic shredding.</p>
           </div>
 
           <!-- Stage 4 -->
-          <div class="card-solid" data-reveal data-reveal-delay="250">
-            <div class="step-number-badge">04</div>
-            <h3>4. Automated Sorting</h3>
+          <div class="card-solid text-center" data-reveal data-reveal-delay="250">
+            <div class="step-card-media">
+              <img src="assets/images/step_automated_sorting.jpg" alt="Automated Sorting">
+            </div>
+            <h3>Automated Sorting</h3>
             <p>Robotic optical arms and density separators isolate lithium cells, plastics, printed circuit boards, and copper.</p>
           </div>
 
           <!-- Stage 5 -->
-          <div class="card-solid" data-reveal data-reveal-delay="300">
-            <div class="step-number-badge">05</div>
-            <h3>5. Material Recovery</h3>
+          <div class="card-solid text-center" data-reveal data-reveal-delay="300">
+            <div class="step-card-media">
+              <img src="assets/images/step_material_recovery.jpg" alt="Material Recovery">
+            </div>
+            <h3>Material Recovery</h3>
             <p>Clean thermal and hydrometallurgical processing reclaims 99.4% pure gold, silver, copper, and aluminum.</p>
           </div>
 
           <!-- Stage 6 -->
-          <div class="card-solid" data-reveal data-reveal-delay="350">
-            <div class="step-number-badge">06</div>
-            <h3>6. Responsible Recycling</h3>
+          <div class="card-solid text-center" data-reveal data-reveal-delay="350">
+            <div class="step-card-media">
+              <img src="assets/images/step_responsible_recycling.jpg" alt="Responsible Recycling">
+            </div>
+            <h3>Responsible Recycling</h3>
             <p>Refined materials are shipped directly to green tech manufacturers to build new electric vehicles and electronics.</p>
           </div>
         </div>
@@ -518,11 +543,8 @@
         <div class="categories-grid sectors-grid">
           <!-- Households -->
           <div class="card-glass text-center" data-reveal data-reveal-delay="100">
-            <div class="category-icon-box">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
-                <polyline points="9 22 9 12 15 12 15 22"></polyline>
-              </svg>
+            <div class="step-card-media">
+              <img src="assets/images/sector_residential.jpg" alt="Residential Households">
             </div>
             <h3 class="subsection-title">Residential Households</h3>
             <p style="color: var(--text-secondary); margin-bottom: 20px;">
@@ -533,11 +555,8 @@
 
           <!-- Corporate Offices -->
           <div class="card-glass text-center" data-reveal data-reveal-delay="200">
-            <div class="category-icon-box">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
-                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
-              </svg>
+            <div class="step-card-media">
+              <img src="assets/images/sector_corporate.jpg" alt="Corporate & IT Asset Disposition">
             </div>
             <h3 class="subsection-title">Corporate & IT Asset Disposition</h3>
             <p style="color: var(--text-secondary); margin-bottom: 20px;">
@@ -548,11 +567,8 @@
 
           <!-- Schools & Universities -->
           <div class="card-glass text-center" data-reveal data-reveal-delay="300">
-            <div class="category-icon-box">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
-                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
-              </svg>
+            <div class="step-card-media">
+              <img src="assets/images/sector_educational.jpg" alt="Schools & Universities">
             </div>
             <h3 class="subsection-title">Schools & Universities</h3>
             <p style="color: var(--text-secondary); margin-bottom: 20px;">
@@ -574,7 +590,7 @@
             <span class="eyebrow-dot"></span>
             ZERO FEES. 100% RESPONSIBLE.
           </div>
-          <h2 class="display-title" style="margin-bottom: 20px;">
+          <h2 class="display-title" style="margin-bottom: 20px; color: #ffffff;">
             Ready to Recycle Your Electronics?
           </h2>
           <p class="lead-text" style="color: #E2ECE8; margin-bottom: 36px;">

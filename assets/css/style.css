@@ -412,6 +412,7 @@ h1, h2, h3, h4, h5, h6 {
   box-shadow: var(--card-shadow);
   position: relative;
   overflow: hidden;
+  text-align: left;
 }
 
 .card-glass:hover {
@@ -438,6 +439,7 @@ h1, h2, h3, h4, h5, h6 {
   padding: 32px;
   transition: var(--transition-smooth);
   box-shadow: var(--card-shadow);
+  text-align: left;
 }
 
 .card-solid:hover {
@@ -579,14 +581,19 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Language / RTL Toggle */
 .rtl-toggle-btn {
-  padding: 6px 12px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   font-size: 0.8rem;
   font-weight: 700;
   font-family: var(--font-mono);
   background: var(--bg-surface-2);
   border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-sm);
   color: var(--text-secondary);
+  transition: var(--transition-fast);
 }
 
 .rtl-toggle-btn:hover {
@@ -687,7 +694,8 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--text-primary);
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
+  text-align: center;
   padding: 10px 0;
   border-bottom: 1px solid var(--border-subtle);
 }
@@ -1007,6 +1015,27 @@ h1, h2, h3, h4, h5, h6 {
   box-shadow: var(--card-shadow-hover);
 }
 
+.category-card-media {
+  width: calc(100% + 64px);
+  margin: -32px -32px 24px -32px;
+  height: 180px;
+  overflow: hidden;
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  border-bottom: 1px solid var(--border-subtle);
+  position: relative;
+}
+
+.category-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-smooth);
+}
+
+.category-card:hover .category-card-media img {
+  transform: scale(1.05);
+}
+
 .category-icon-box {
   width: 56px;
   height: 56px;
@@ -1019,6 +1048,7 @@ h1, h2, h3, h4, h5, h6 {
   margin-bottom: 24px;
   transition: var(--transition-fast);
 }
+
 
 .category-card:hover .category-icon-box,
 .card-glass:hover .category-icon-box,
@@ -1054,21 +1084,26 @@ h1, h2, h3, h4, h5, h6 {
 
 .accepted-items-list {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   justify-content: center;
-  gap: 8px;
+  gap: 6px;
   padding-top: 16px;
   border-top: 1px solid var(--border-subtle);
 }
 
 .accepted-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-size: 0.7rem;
   background: var(--bg-surface-2);
   color: var(--text-secondary);
-  padding: 4px 10px;
+  padding: 4px 8px;
   border-radius: var(--radius-full);
   border: 1px solid var(--border-subtle);
+  line-height: 1;
+  white-space: nowrap;
 }
 
 /* --- Section: How It Works (Horizontal Pathway) --- */
@@ -1128,6 +1163,36 @@ h1, h2, h3, h4, h5, h6 {
   box-shadow: 0 0 16px var(--brand-lime-glow);
 }
 
+.step-card-media {
+  width: 100%;
+  height: 180px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  margin-bottom: 24px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface-2);
+}
+
+.step-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-smooth);
+}
+
+.card-solid:hover .step-card-media img {
+  transform: scale(1.05);
+}
+
+#circularJourneySection .card-solid h3 {
+  font-size: 1.25rem;
+  margin-bottom: 12px;
+  min-height: 2.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 .process-step-card h3 {
   font-size: 1.25rem;
   margin-bottom: 12px;
@@ -1155,6 +1220,11 @@ h1, h2, h3, h4, h5, h6 {
   padding: 36px 24px;
   text-align: center;
   transition: var(--transition-smooth);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
 }
 
 .stat-box:hover {
@@ -1164,11 +1234,12 @@ h1, h2, h3, h4, h5, h6 {
 
 .stat-number {
   font-family: var(--font-heading);
-  font-size: clamp(2.4rem, 4vw, 3.2rem);
+  font-size: clamp(2rem, 3.5vw, 3rem);
   font-weight: 800;
   color: var(--brand-lime);
   line-height: 1;
   margin-bottom: 10px;
+  white-space: nowrap;
 }
 
 .stat-label {
@@ -1250,6 +1321,7 @@ h1, h2, h3, h4, h5, h6 {
   display: flex;
   align-items: flex-start;
   gap: 16px;
+  text-align: left;
 }
 
 .issue-icon {
@@ -1321,6 +1393,10 @@ h1, h2, h3, h4, h5, h6 {
 .value-card h3 {
   font-size: 1.2rem;
   margin-bottom: 10px;
+  min-height: 3.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .value-card p {
@@ -1370,6 +1446,16 @@ h1, h2, h3, h4, h5, h6 {
   margin: 0 auto;
 }
 
+.cta-banner-card .display-title,
+.cta-banner-card h2,
+.cta-banner-card h3,
+.cta-banner-section .display-title,
+.cta-banner-section h2,
+#finalConversionSection .display-title,
+#finalConversionSection h2 {
+  color: #ffffff !important;
+}
+
 /* --- Home 2: Interactive Materials Worth Recovering --- */
 .materials-grid {
   display: flex;
@@ -1389,6 +1475,25 @@ h1, h2, h3, h4, h5, h6 {
   flex-direction: column;
   align-items: center;
   text-align: center;
+  width: 100%;
+}
+
+.material-element-card h3 {
+  min-height: 2.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+}
+
+.material-element-card p {
+  min-height: 3.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex-grow: 1;
   width: 100%;
 }
 
@@ -2005,7 +2110,13 @@ h1, h2, h3, h4, h5, h6 {
   }
 
   .split-editorial-grid ul {
-    align-items: center;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    margin-left: auto;
+    margin-right: auto;
+    width: fit-content;
   }
   
   .calculator-box {
@@ -2150,33 +2261,30 @@ h1, h2, h3, h4, h5, h6 {
 
   .hero-2-orbit-visual {
     height: auto;
-    min-height: 280px;
-    padding-bottom: 10px;
+    padding: 30px 16px;
     display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+    flex-direction: column;
     align-items: center;
-    gap: 8px;
+    gap: 12px;
   }
 
   #orbitSystemCanvas {
-    height: 220px;
+    display: none;
   }
 
   .orbit-center-node {
-    width: 86px;
-    height: 86px;
-    margin-top: 65px;
-    margin-bottom: 20px;
+    width: 96px;
+    height: 96px;
+    margin: 0 0 16px 0;
   }
 
   .orbit-center-node svg {
-    width: 24px;
-    height: 24px;
+    width: 28px;
+    height: 28px;
   }
 
   .orbit-center-node span {
-    font-size: 0.62rem;
+    font-size: 0.65rem;
   }
 
   .orbit-step-pill {
@@ -2186,10 +2294,73 @@ h1, h2, h3, h4, h5, h6 {
     right: auto !important;
     bottom: auto !important;
     transform: none !important;
-    font-size: 0.76rem;
-    padding: 6px 12px;
+    width: 100%;
+    max-width: 280px;
+    font-size: 0.8rem;
+    padding: 10px 16px;
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
   }
+}
+
+/* --- Home 2: Sectors Grid Overrides --- */
+.sectors-grid .card-glass {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.sectors-grid h3 {
+  min-height: 2.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sectors-grid .btn-link {
+  margin-top: auto;
+}
+
+/* --- Services Page: All Services Grid Overrides --- */
+#allServicesGridSection .card-solid {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+#allServicesGridSection .card-solid h3 {
+  min-height: 3.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#allServicesGridSection .btn-link {
+  margin-top: auto;
+}
+
+/* --- Contact Page: Hubs Section Overrides --- */
+#contactHubsSection .card-solid {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+#contactHubsSection .card-solid h3 {
+  min-height: 2.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#contactHubsSection .card-solid p {
+  min-height: 3.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#contactHubsSection .hub-info-tag {
+  margin-top: auto;
 }
 
 /* Reduced Motion */
@@ -2199,5 +2370,21 @@ h1, h2, h3, h4, h5, h6 {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+}
+
+/* --- Impact Page: Recovered Materials Card Header Alignment --- */
+.split-editorial-grid .card-glass > div:first-of-type span:last-child {
+  text-align: right;
+}
+
+@media (max-width: 576px) {
+  .split-editorial-grid .card-glass > div:first-of-type {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 6px;
+  }
+  .split-editorial-grid .card-glass > div:first-of-type span:last-child {
+    text-align: left !important;
   }
 }
