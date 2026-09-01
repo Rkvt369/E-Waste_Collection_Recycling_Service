@@ -16,6 +16,14 @@ function initScrollReveals() {
   const revealElements = document.querySelectorAll('[data-reveal]');
   if (!revealElements.length) return;
 
+  // Instantly reveal elements already visible in or above the viewport on initial load
+  revealElements.forEach(el => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top <= (window.innerHeight || document.documentElement.clientHeight)) {
+      el.classList.add('revealed');
+    }
+  });
+
   const observer = new IntersectionObserver((entries, obs) => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
@@ -24,11 +32,20 @@ function initScrollReveals() {
       }
     });
   }, {
-    rootMargin: '0px 0px -60px 0px',
-    threshold: 0.1
+    rootMargin: '50px 0px 0px 0px',
+    threshold: 0.05
   });
 
-  revealElements.forEach(el => observer.observe(el));
+  revealElements.forEach(el => {
+    if (!el.classList.contains('revealed')) {
+      observer.observe(el);
+    }
+  });
+
+  // Safety fallback timeout to ensure content is never permanently hidden
+  setTimeout(() => {
+    revealElements.forEach(el => el.classList.add('revealed'));
+  }, 1000);
 }
 
 /* --- Animated Number Counters --- */
@@ -91,8 +108,9 @@ function initHero1EcosystemCanvas() {
   const colors = ['#10E778', '#14B8A6', '#00F59B', 'rgba(255,255,255,0.4)'];
 
   function resize() {
-    width = canvas.width = canvas.parentElement.offsetWidth;
-    height = canvas.height = canvas.parentElement.offsetHeight;
+    if (!canvas || !canvas.parentElement) return;
+    width = canvas.width = Math.max(canvas.parentElement.offsetWidth || 300, 300);
+    height = canvas.height = Math.max(canvas.parentElement.offsetHeight || 300, 300);
   }
 
   window.addEventListener('resize', resize);
@@ -205,8 +223,9 @@ function initHero2OrbitCanvas() {
   let angle = 0;
 
   function resize() {
-    width = canvas.width = canvas.parentElement.offsetWidth;
-    height = canvas.height = canvas.parentElement.offsetHeight;
+    if (!canvas || !canvas.parentElement) return;
+    width = canvas.width = Math.max(canvas.parentElement.offsetWidth || 300, 300);
+    height = canvas.height = Math.max(canvas.parentElement.offsetHeight || 300, 300);
   }
 
   window.addEventListener('resize', resize);

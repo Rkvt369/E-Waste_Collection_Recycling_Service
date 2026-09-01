@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Service Details — Corporate IT Asset Disposition (ITAD) & Data Sanitization | EcoTech</title>
+  <meta name="description" content="In-depth specifications of our enterprise IT asset disposition (ITAD), DoD/NIST compliant cryptographic data erasure, hardware dismantling, and green certificates.">
+  <meta name="keywords" content="ITAD details, corporate e-waste, NIST 800-88 data destruction, enterprise server recycling, chain of custody">
+  
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="EcoTech — IT Asset Disposition & Certified Data Sanitization">
+  <meta property="og:description" content="End-to-end hardware recycling with serialized chain of custody and 100% data destruction.">
+  <meta property="og:image" content="../assets/images/tech_dismantling.jpg">
+  
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2310E778'><path d='M12 2L4 6v6c0 5.55 3.84 10.74 8 12 4.16-1.26 8-6.45 8-12V6l-8-4zm0 4l6 3v4.5c0 3.8-2.6 7.4-6 8.5-3.4-1.1-6-4.7-6-8.5V9l6-3z'/></svg>">
+  
+  <!-- Fonts Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Syne:wght@600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
+
+  <div class="ambient-glow" style="top: 15%; right: 20%;"></div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-container">
+      <a href="index.html" class="brand-logo" aria-label="EcoTech Home">
+        <div class="brand-logo-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <polyline points="23 4 23 10 17 10"></polyline>
+            <polyline points="1 20 1 14 7 14"></polyline>
+            <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+          </svg>
+        </div>
+        <span class="brand-text">Eco<span>Tech</span></span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="home-2.html" class="nav-link">Home 2</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link active">Services</a>
+        <a href="impact.html" class="nav-link">Impact</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle-btn" aria-label="Toggle Dark or Light Mode" title="Toggle Theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button class="rtl-toggle-btn" aria-label="Toggle Right to Left direction" title="Toggle RTL">RTL</button>
+
+        <a href="booking.html" class="btn btn-primary">
+          Schedule Pickup
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+
+        <button class="mobile-nav-toggle" aria-label="Open Navigation Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Offcanvas Menu -->
+  <div class="offcanvas-backdrop"></div>
+  <aside class="mobile-offcanvas" aria-label="Mobile Navigation">
+    <div>
+      <div class="offcanvas-header">
+        <a href="index.html" class="brand-logo">
+          <div class="brand-logo-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <polyline points="23 4 23 10 17 10"></polyline>
+              <polyline points="1 20 1 14 7 14"></polyline>
+              <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+            </svg>
+          </div>
+          <span class="brand-text">Eco<span>Tech</span></span>
+        </a>
+        <button class="offcanvas-close-btn" aria-label="Close Navigation Menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <nav class="offcanvas-nav">
+        <a href="index.html" class="offcanvas-link">Home</a>
+        <a href="home-2.html" class="offcanvas-link">Home 2</a>
+        <a href="about.html" class="offcanvas-link">About</a>
+        <a href="services.html" class="offcanvas-link active">Services</a>
+        <a href="impact.html" class="offcanvas-link">Impact</a>
+        <a href="contact.html" class="offcanvas-link">Contact</a>
+      </nav>
+    </div>
+    <div>
+      <a href="booking.html" class="btn btn-primary" style="width: 100%; margin-bottom: 16px;">Schedule Free Pickup</a>
+      <p style="font-size: 0.82rem; color: var(--text-muted); text-align: center;">Toll Free: 1-800-ECO-TECH</p>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT (EXACTLY 5 SECTIONS FOR SERVICE DETAILS) -->
+  <main id="mainContent">
+
+    <!-- SECTION 1 — Service Hero -->
+    <section class="section-lg" style="padding-top: calc(var(--header-height) + 60px); background: radial-gradient(ellipse at 50% 30%, rgba(16, 231, 120, 0.08) 0%, var(--bg-main) 70%);">
+      <div class="container text-center">
+        <div style="max-width: 860px; margin: 0 auto;" data-reveal>
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            ENTERPRISE ASSET RETIREMENT
+          </div>
+          <h1 class="display-title">
+            Corporate ITAD & <span class="text-gradient">Certified Data Sanitization.</span>
+          </h1>
+          <p class="lead-text" style="margin-top: 24px;">
+            Securely retire obsolete data center infrastructure, laptops, and enterprise networking hardware with military-grade NIST 800-88 data destruction and verified ESG circular reporting.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2 — Service Overview -->
+    <section class="section" style="background: var(--bg-surface-2);">
+      <div class="container">
+        <div class="split-editorial-grid">
+          <div class="editorial-visual-frame" data-reveal>
+            <img src="../assets/images/tech_dismantling.jpg" alt="Technician disassembling components in secure data facility" loading="lazy">
+          </div>
+          <div data-reveal data-reveal-delay="200">
+            <div class="eyebrow">
+              <span class="eyebrow-dot"></span>
+              DEEP OVERVIEW
+            </div>
+            <h2 class="section-title">Zero Risk. Total Compliance. Zero Landfill.</h2>
+            <p class="lead-text" style="margin-bottom: 20px;">
+              EcoTech’s IT Asset Disposition (ITAD) service handles the end-of-lifecycle process for Fortune 500 companies, universities, and government contractors.
+            </p>
+            <p style="color: var(--text-secondary); margin-bottom: 24px;">
+              Our locked, GPS-tracked transportation custody protocols ensure that every storage drive is serialized, tracked, and cryptographically purged or hydraulically crushed within our secure processing perimeter.
+            </p>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+              <div style="background: var(--bg-surface); padding: 16px; border-radius: var(--radius-md); border: 1px solid var(--border-subtle);">
+                <strong style="color: var(--brand-lime); display: block; font-family: var(--font-mono); font-size: 1.1rem; margin-bottom: 4px;">NIST 800-88</strong>
+                <span style="font-size: 0.85rem; color: var(--text-secondary);">3-Pass Cryptographic Overwrite</span>
+              </div>
+              <div style="background: var(--bg-surface); padding: 16px; border-radius: var(--radius-md); border: 1px solid var(--border-subtle);">
+                <strong style="color: var(--brand-lime); display: block; font-family: var(--font-mono); font-size: 1.1rem; margin-bottom: 4px;">Serialized CODs</strong>
+                <span style="font-size: 0.85rem; color: var(--text-secondary);">Certificate of Destruction on all drives</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3 — What We Accept -->
+    <section class="section-lg" id="whatWeAcceptDeep">
+      <div class="container">
+        <div class="section-header text-center" data-reveal>
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            ACCEPTED HARDWARE
+          </div>
+          <h2 class="section-title">Accepted Enterprise & Consumer Hardware</h2>
+          <p class="lead-text">
+            Our facilities are equipped to process all categories of electronic equipment safely.
+          </p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;">
+          <div class="card-glass" data-reveal data-reveal-delay="100">
+            <h3 class="subsection-title" style="color: var(--brand-lime);">Computing & Storage</h3>
+            <ul style="display: flex; flex-direction: column; gap: 10px; font-size: 0.92rem; color: var(--text-secondary); margin-top: 16px;">
+              <li>• Rack & Blade Servers</li>
+              <li>• Desktop Workstations & PCs</li>
+              <li>• Enterprise SAN & NAS Arrays</li>
+              <li>• NVMe, SSD, and SAS Hard Drives</li>
+              <li>• Laptops & Portable Devices</li>
+            </ul>
+          </div>
+
+          <div class="card-glass" data-reveal data-reveal-delay="150">
+            <h3 class="subsection-title" style="color: var(--brand-lime);">Network Infrastructure</h3>
+            <ul style="display: flex; flex-direction: column; gap: 10px; font-size: 0.92rem; color: var(--text-secondary); margin-top: 16px;">
+              <li>• Core Routers & Switches</li>
+              <li>• Hardware Firewalls & VPN Gateways</li>
+              <li>• Optical Fiber Multiplexers</li>
+              <li>• Telecom & VoIP Infrastructure</li>
+              <li>• Patch Panels & Server Racks</li>
+            </ul>
+          </div>
+
+          <div class="card-glass" data-reveal data-reveal-delay="200">
+            <h3 class="subsection-title" style="color: var(--brand-lime);">Power & Lab Equipment</h3>
+            <ul style="display: flex; flex-direction: column; gap: 10px; font-size: 0.92rem; color: var(--text-secondary); margin-top: 16px;">
+              <li>• Industrial 3-Phase UPS Units</li>
+              <li>• Lithium & Lead-Acid Battery Banks</li>
+              <li>• Oscilloscopes & Spectrum Analyzers</li>
+              <li>• Medical & Diagnostic Electronic Tech</li>
+              <li>• High-Voltage Power Inverters</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4 — Process + Benefits -->
+    <section class="section" style="background: var(--bg-surface-2);">
+      <div class="container">
+        <div class="section-header text-center" data-reveal>
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            SECURITY ASSURANCE
+          </div>
+          <h2 class="section-title">The Four Pillars of Data Security</h2>
+          <p class="lead-text">
+            Guaranteed compliance with HIPAA, GDPR, FACTA, and GLBA regulatory frameworks.
+          </p>
+        </div>
+
+        <div class="values-grid">
+          <div class="value-card" data-reveal data-reveal-delay="100">
+            <div class="value-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+            </div>
+            <h3>Chain of Custody</h3>
+            <p>Every asset is scanned onto our transport manifests with GPS timestamp tracking from site pickup to our depot.</p>
+          </div>
+
+          <div class="value-card" data-reveal data-reveal-delay="200">
+            <div class="value-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3>Physical Shredding</h3>
+            <p>Non-reusable HDDs and flash drives pass through high-torque industrial shredders, reducing platters to 2mm particles.</p>
+          </div>
+
+          <div class="value-card" data-reveal data-reveal-delay="300">
+            <div class="value-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+              </svg>
+            </div>
+            <h3>ESG Material Audits</h3>
+            <p>Receive comprehensive carbon abatement data to include in your enterprise annual sustainability reports.</p>
+          </div>
+
+          <div class="value-card" data-reveal data-reveal-delay="400">
+            <div class="value-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 8v4l3 3"></path>
+              </svg>
+            </div>
+            <h3>48-Hour Turnaround</h3>
+            <p>Rapid processing and certificate issuance through our automated logistics and laboratory pipeline.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5 — CTA -->
+    <section class="section-lg cta-banner-section" style="background: radial-gradient(circle at 50% 50%, var(--brand-forest-light) 0%, var(--brand-forest-dark) 100%);">
+      <div class="container text-center">
+        <div style="max-width: 740px; margin: 0 auto;" data-reveal>
+          <div class="eyebrow" style="background: rgba(16, 231, 120, 0.15); border-color: var(--brand-lime);">
+            <span class="eyebrow-dot"></span>
+            ZERO RISK. MAXIMUM IMPACT.
+          </div>
+          <h2 class="display-title" style="color: #ffffff !important; margin-bottom: 20px;">
+            Book Your Enterprise or Residential Collection.
+          </h2>
+          <p class="lead-text" style="color: #E2ECE8; margin-bottom: 36px;">
+            Speak with an environmental compliance manager or schedule a zero-emission collection van online.
+          </p>
+          <div class="hero-cta-group" style="justify-content: center; margin-bottom: 0;">
+            <a href="booking.html" class="btn btn-primary" style="font-size: 1.05rem; padding: 16px 36px;">
+              Schedule Free Pickup
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="contact.html" class="btn btn-glass" style="font-size: 1.05rem; padding: 16px 32px;">
+              Custom Corporate Quote
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <div class="brand-logo-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <polyline points="23 4 23 10 17 10"></polyline>
+                <polyline points="1 20 1 14 7 14"></polyline>
+                <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+              </svg>
+            </div>
+            <span class="brand-text">Eco<span>Tech</span></span>
+          </a>
+          <p>Transforming discarded electronic assets into circular resources through certified zero-landfill recovery.</p>
+          <div class="footer-social-links">
+            <a href="#" class="social-btn" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+            <a href="#" class="social-btn" aria-label="X"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.733 16h4.267l-11.733 -16z"></path><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path></svg></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+            <a href="#" class="social-btn" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Home 1</a></li>
+            <li><a href="home-2.html" class="footer-link">Home 2</a></li>
+            <li><a href="services.html" class="footer-link">Services</a></li>
+            <li><a href="impact.html" class="footer-link">Impact</a></li>
+            <li><a href="about.html" class="footer-link">About</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Support</h4>
+          <ul class="footer-links">
+            <li><a href="booking.html" class="footer-link">Schedule Pickup</a></li>
+            <li><a href="service-details.html" class="footer-link">Accepted Items Guide</a></li>
+            <li><a href="contact.html#faqSection" class="footer-link">FAQs</a></li>
+            <li><a href="coming-soon.html" class="footer-link">Smart Kiosk Network</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Newsletter</h4>
+          <p style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 12px;">Stay informed on sustainability milestones.</p>
+          <form class="footer-newsletter-form">
+            <input type="email" class="form-input" placeholder="Enter your email" required aria-label="Email">
+            <button type="submit" class="btn btn-primary" style="padding: 10px 20px;">Join</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 EcoTech Solutions Inc. All rights reserved.</div>
+        <a href="#siteHeader" class="back-to-top-btn" aria-label="Back to top">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"></polyline></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/animations.js"></script>
+</body>
+</html>
