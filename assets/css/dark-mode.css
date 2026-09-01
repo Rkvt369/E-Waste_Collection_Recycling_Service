@@ -8,10 +8,27 @@
   color: #0E1A16;
 }
 
+[data-theme="light"] .text-gradient {
+  background: linear-gradient(135deg, #0D1C16 15%, #0B8E47 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+[data-theme="light"] .nav-link {
+  color: #1A3329;
+  font-weight: 600;
+}
+
+[data-theme="light"] .nav-link:hover,
+[data-theme="light"] .nav-link.active {
+  color: #0E1A16;
+}
+
 [data-theme="light"] .site-header.scrolled {
-  background: rgba(255, 255, 255, 0.88);
-  border-bottom: 1px solid rgba(10, 46, 35, 0.08);
-  box-shadow: 0 10px 30px rgba(10, 46, 35, 0.05);
+  background: rgba(255, 255, 255, 0.92);
+  border-bottom: 1px solid rgba(10, 46, 35, 0.1);
+  box-shadow: 0 10px 30px rgba(10, 46, 35, 0.08);
 }
 
 [data-theme="light"] .hero-1 {
@@ -19,7 +36,38 @@
 }
 
 [data-theme="light"] .hero-2 {
-  background: radial-gradient(ellipse at 50% 50%, rgba(16, 184, 98, 0.06) 0%, #F4F8F6 75%);
+  background: linear-gradient(180deg, rgba(244, 248, 246, 0.25) 0%, rgba(244, 248, 246, 0.45) 100%), url('../images/hero_circular_bg.jpg') center/cover no-repeat;
+}
+
+[data-theme="light"] .hero-2-header {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  padding: 44px 36px;
+  border-radius: var(--radius-xl);
+  border: 1px solid rgba(10, 46, 35, 0.12);
+  box-shadow: 0 20px 50px rgba(10, 46, 35, 0.08);
+}
+
+[data-theme="light"] .hero-2 .eyebrow {
+  background: #EAF2EE;
+  color: #0D9C51;
+  border: 1px solid rgba(13, 156, 81, 0.35);
+  font-weight: 700;
+}
+
+[data-theme="light"] .hero-2 .eyebrow-dot {
+  background-color: #0D9C51;
+  box-shadow: 0 0 8px #0D9C51;
+}
+
+[data-theme="light"] .hero-2 .display-title {
+  color: #0E1A16;
+}
+
+[data-theme="light"] .hero-2 .lead-text {
+  color: #2D4439;
+  font-weight: 500;
 }
 
 [data-theme="light"] .hero-visual-card {
@@ -162,4 +210,13 @@
   border-color: rgba(10, 46, 35, 0.15);
   color: #0E1A16;
   box-shadow: 0 8px 24px rgba(10, 46, 35, 0.08);
+}
+
+[data-theme="light"] .cta-banner-section .display-title,
+[data-theme="light"] .cta-banner-section h1,
+[data-theme="light"] .cta-banner-section h2,
+[data-theme="light"] .cta-banner-section h3,
+[data-theme="light"] #finalConversionSection .display-title,
+[data-theme="light"] #finalConversionSection h2 {
+  color: #FFFFFF !important;
 }

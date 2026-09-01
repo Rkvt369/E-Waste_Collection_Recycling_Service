@@ -39,7 +39,7 @@
 
   /* Typography */
   --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-heading: 'Space Grotesk', sans-serif;
+  --font-heading: 'Plus Jakarta Sans', 'Space Grotesk', sans-serif;
   --font-mono: 'Space Grotesk', monospace;
 
   /* Sizing & Spacing */
@@ -204,26 +204,31 @@ h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading);
   color: var(--text-primary);
   font-weight: 700;
-  line-height: 1.15;
-  letter-spacing: -0.02em;
+  line-height: 1.2;
+  letter-spacing: -0.005em;
 }
 
 .display-title {
   font-size: clamp(2.5rem, 5.5vw, 4.5rem);
-  font-weight: 800;
-  line-height: 1.05;
-  letter-spacing: -0.03em;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  margin-bottom: 20px;
 }
 
 .section-title {
   font-size: clamp(2rem, 3.8vw, 3rem);
   margin-bottom: 20px;
   font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.005em;
 }
 
 .subsection-title {
   font-size: clamp(1.4rem, 2.2vw, 1.85rem);
   margin-bottom: 14px;
+  line-height: 1.25;
+  letter-spacing: 0;
 }
 
 .lead-text {
@@ -264,7 +269,18 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .text-gradient {
+  display: inline-block;
   background: linear-gradient(135deg, var(--text-primary) 30%, var(--brand-lime) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  padding-right: 0.05em;
+  padding-left: 0.02em;
+  vertical-align: top;
+}
+
+[data-theme="light"] .text-gradient {
+  background: linear-gradient(135deg, #0D1C16 15%, #0B8E47 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -481,7 +497,7 @@ h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading);
   font-size: 1.35rem;
   font-weight: 800;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.005em;
   color: var(--text-primary);
 }
 
@@ -870,7 +886,7 @@ h1, h2, h3, h4, h5, h6 {
   align-items: center;
   position: relative;
   overflow: hidden;
-  background: radial-gradient(ellipse at 50% 50%, rgba(10, 46, 35, 0.4) 0%, var(--bg-main) 75%);
+  background: linear-gradient(180deg, rgba(8, 13, 11, 0.72) 0%, rgba(8, 13, 11, 0.88) 100%), url('../images/hero_circular_bg.jpg') center/cover no-repeat;
 }
 
 .hero-2-container {
@@ -1084,11 +1100,12 @@ h1, h2, h3, h4, h5, h6 {
 
 .accepted-items-list {
   display: flex;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   justify-content: center;
-  gap: 6px;
+  gap: 8px;
   padding-top: 16px;
   border-top: 1px solid var(--border-subtle);
+  width: 100%;
 }
 
 .accepted-tag {
@@ -1096,14 +1113,16 @@ h1, h2, h3, h4, h5, h6 {
   align-items: center;
   justify-content: center;
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.72rem;
   background: var(--bg-surface-2);
   color: var(--text-secondary);
-  padding: 4px 8px;
+  padding: 5px 10px;
   border-radius: var(--radius-full);
   border: 1px solid var(--border-subtle);
-  line-height: 1;
-  white-space: nowrap;
+  line-height: 1.2;
+  white-space: normal;
+  text-align: center;
+  max-width: 100%;
 }
 
 /* --- Section: How It Works (Horizontal Pathway) --- */
@@ -2195,6 +2214,7 @@ h1, h2, h3, h4, h5, h6 {
   
   .display-title {
     font-size: 2.2rem;
+    line-height: 1.18;
   }
   
   .process-timeline {
